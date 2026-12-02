@@ -1,6 +1,6 @@
 cask "network-menu-bar" do
-  version "0.5.0"
-  sha256 "1ab89098e9ca2e09da54046eeccfb15c3e22b30c856f2cbbefff2b45adfac1aa"
+  version "0.5.1"
+  sha256 "6af3262f35655b70832d339b89fbd22ab368bd00d01b90b2162f2eae9627d220"
 
   url "https://github.com/kijart/network-menu-bar/releases/download/#{version}/Network-Menu-Bar-#{version}.dmg"
   name "Network Menu Bar"
